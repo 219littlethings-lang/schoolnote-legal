@@ -107,7 +107,7 @@ footer.site-footer{border-top:1px solid var(--border);background:var(--surface);
     <div class="item"><span class="k">이용 목적</span><span class="v">로그인·클라우드 백업·가족 공유, 학원비 정산·알림, 커뮤니티·학원 검색, 광고 게재</span></div>
     <div class="item"><span class="k">보관 기간</span><span class="v">회원 탈퇴 시까지(클라우드) · 기기에 저장된 정보는 앱 삭제 또는 데이터 삭제 시까지</span></div>
     <div class="item"><span class="k">제3자 서비스</span><span class="v">Supabase(저장·인증), Google AdMob(광고), 카카오 로컬·나이스·공공데이터포털(학원 검색), Expo(푸시 전송)</span></div>
-    <div class="item"><span class="k">계정 삭제(회원 탈퇴)</span><span class="v">가입 이메일로 <a href="mailto:219littlethings@gmail.com">219littlethings@gmail.com</a>에 요청 → 확인 후 영업일 7일 이내 삭제</span></div>
+    <div class="item"><span class="k">계정 삭제(회원 탈퇴)</span><span class="v">앱 내 <strong>마이페이지 → 회원 탈퇴</strong>에서 즉시 삭제 · 이메일(<a href="mailto:219littlethings@gmail.com">219littlethings@gmail.com</a>) 요청도 가능</span></div>
     <div class="item"><span class="k">아동 개인정보</span><span class="v">학부모·보호자 대상 서비스 · 자녀 정보는 보호자가 직접 입력·관리</span></div>
   </section>
 
@@ -179,9 +179,9 @@ footer.site-footer{border-top:1px solid var(--border);background:var(--surface);
     <h2 id="s3">3. 개인정보의 보유 및 이용 기간</h2>
     <p>서비스는 수집·이용 목적이 달성되거나 회원 탈퇴 시까지 개인정보를 보관하며, 보유 기간이 끝나면 지체 없이 파기합니다.</p>
     <ul>
-      <li><strong>계정 정보(이메일·비밀번호)</strong>: 회원 탈퇴 시까지</li>
+      <li><strong>계정 정보(이메일·비밀번호)</strong>: 회원 탈퇴 시까지 (앱에서 회원 탈퇴를 누르면 즉시 삭제)</li>
       <li><strong>클라우드 백업(자녀·학원·캘린더·알림 설정)</strong>: 회원 탈퇴 시까지. 로그아웃 상태에서는 기기에만 저장</li>
-      <li><strong>커뮤니티 글·댓글·좋아요 기록</strong>: 회원 탈퇴 시까지 (탈퇴 시 삭제)</li>
+      <li><strong>커뮤니티 글·댓글·좋아요 기록</strong>: 회원 탈퇴 시까지 (탈퇴 시 즉시 삭제)</li>
       <li><strong>기기 푸시 토큰</strong>: 로그아웃 시 이 기기의 토큰 삭제, 회원 탈퇴 시까지</li>
       <li><strong>가족 그룹 정보</strong>: 회원 탈퇴 시까지 (탈퇴 시 내 멤버십 삭제, 내가 만든 그룹은 그룹 정보도 삭제)</li>
       <li><strong>기기 내 저장 정보</strong>: 앱 삭제 또는 휴대폰 설정에서 앱 데이터를 삭제할 때까지</li>
@@ -196,9 +196,9 @@ footer.site-footer{border-top:1px solid var(--border);background:var(--surface);
     <p>회원 탈퇴, 수집·이용 목적 달성, 보유 기간 경과 등 개인정보를 보관할 필요가 없어지는 때에 지체 없이 파기합니다.</p>
     <h3>파기 절차</h3>
     <ol>
-      <li>회원 탈퇴 또는 삭제 요청을 접수하고 본인 여부를 확인합니다.</li>
-      <li>내부 절차에 따라 해당 개인정보를 지체 없이(영업일 기준 7일 이내) 파기합니다.</li>
-      <li>처리 결과를 요청한 이메일 주소로 알려 드립니다.</li>
+      <li><strong>앱에서 직접 탈퇴</strong>: 마이페이지 → 회원 탈퇴에서 확인 창 두 번을 거치면 서버의 계정과 클라우드 기록을 <strong>즉시</strong> 파기합니다.</li>
+      <li><strong>이메일로 요청</strong>: 회원 탈퇴 또는 삭제 요청을 접수하고 본인 여부를 확인한 뒤 지체 없이(영업일 기준 7일 이내) 파기합니다.</li>
+      <li>이메일로 요청한 경우 처리 결과를 요청한 이메일 주소로 알려 드립니다.</li>
     </ol>
     <h3>파기 방법</h3>
     <ul>
@@ -210,11 +210,21 @@ footer.site-footer{border-top:1px solid var(--border);background:var(--surface);
 
   <section aria-labelledby="s5">
     <h2 id="s5">5. 계정 삭제(회원 탈퇴) 및 개인정보 파기 절차</h2>
-    <p>이용자는 언제든지 계정과 개인정보의 삭제를 요청할 수 있습니다. 스쿨노트는 아래 절차로 계정 삭제를 안내합니다.</p>
+    <p>이용자는 언제든지 앱 안에서 직접 계정과 개인정보를 삭제할 수 있으며, 이메일로 삭제를 요청할 수도 있습니다. 스쿨노트는 아래 절차로 계정 삭제를 안내합니다.</p>
 
     <div class="card">
-      <h3>① 요청 방법 — 이메일</h3>
-      <p>가입한 이메일 주소에서 <a href="mailto:219littlethings@gmail.com?subject=%5B%EC%8A%A4%EC%BF%A8%EB%85%B8%ED%8A%B8%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD%5D">219littlethings@gmail.com</a>으로 제목에 <strong>[스쿨노트 계정 삭제 요청]</strong>이라고 적어 메일을 보내 주세요. 본문에 가입 이메일 주소를 함께 적어 주시면 확인이 빠릅니다.</p>
+      <h3>① 앱에서 바로 삭제 (마이페이지 → 회원 탈퇴)</h3>
+      <ol>
+        <li>앱 아래 <strong>마이</strong> 탭 → 로그인한 계정 카드의 <strong>회원 탈퇴</strong>를 누릅니다.</li>
+        <li>“계정과 클라우드 백업·커뮤니티 글이 모두 삭제되며 복구할 수 없습니다” 확인 창에서 <strong>탈퇴하기</strong>를 누릅니다.</li>
+        <li>마지막 확인 창에서 <strong>계정 삭제</strong>를 누르면 <strong>즉시</strong> 삭제가 끝나고 앱은 자동으로 로그아웃됩니다.</li>
+      </ol>
+      <p class="small">앱에서 탈퇴하면 별도의 확인 절차나 대기 기간 없이 바로 처리됩니다.</p>
+    </div>
+
+    <div class="card">
+      <h3>② 이메일로 요청 — 보조 방법</h3>
+      <p>앱을 쓰기 어려운 경우 가입한 이메일 주소에서 <a href="mailto:219littlethings@gmail.com?subject=%5B%EC%8A%A4%EC%BF%A8%EB%85%B8%ED%8A%B8%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD%5D">219littlethings@gmail.com</a>으로 제목에 <strong>[스쿨노트 계정 삭제 요청]</strong>이라고 적어 메일을 보내 주세요. 본문에 가입 이메일 주소를 함께 적어 주시면 확인이 빠릅니다.</p>
       <ul>
         <li>가입한 이메일 주소에서 보낸 요청인지 확인한 뒤 처리합니다.</li>
         <li>다른 주소로 요청하신 경우 본인 확인을 위해 가입 이메일로 확인 메일을 보낼 수 있습니다.</li>
@@ -222,12 +232,12 @@ footer.site-footer{border-top:1px solid var(--border);background:var(--surface);
     </div>
 
     <div class="card">
-      <h3>② 처리 기한</h3>
-      <p>요청을 확인한 날부터 지체 없이 처리하며, 늦어도 <strong>영업일 기준 7일 이내</strong>에 처리 완료 여부를 이메일로 알려 드립니다.</p>
+      <h3>③ 처리 기한</h3>
+      <p>앱에서 <strong>회원 탈퇴</strong>를 누른 경우 <strong>즉시</strong> 처리됩니다. 이메일로 요청하신 경우 요청을 확인한 날부터 지체 없이 처리하며, 늦어도 <strong>영업일 기준 7일 이내</strong>에 처리 완료 여부를 이메일로 알려 드립니다.</p>
     </div>
 
     <div class="card">
-      <h3>③ 삭제되는 정보</h3>
+      <h3>④ 삭제되는 정보</h3>
       <ul>
         <li><strong>계정</strong>: 이메일 주소, 비밀번호, 인증 정보(Supabase Auth 계정 전체)</li>
         <li><strong>클라우드 백업</strong>: 자녀 정보(이름·생년월일·성별), 학원·수업·수강료·메모, 캘린더 결석·보강 기록, 알림 설정</li>
@@ -239,14 +249,14 @@ footer.site-footer{border-top:1px solid var(--border);background:var(--surface);
     </div>
 
     <div class="card">
-      <h3>④ 기기에 저장된 정보</h3>
-      <p>앱의 정산·캘린더·알림 설정 등 기기에 저장된 정보는 <strong>앱을 삭제하거나 휴대폰 설정에서 앱 데이터를 지우면</strong> 함께 삭제됩니다. 계정 삭제 후에도 기기에는 남아 있을 수 있으니, 원하시면 앱을 삭제하거나 데이터를 초기화해 주세요.</p>
+      <h3>⑤ 기기에 저장된 정보</h3>
+      <p>앱에서 회원 탈퇴해도 이 기기의 정산·캘린더·알림 설정 등 기기에 저장된 정보는 로그아웃 상태의 기기 기록으로 남을 수 있습니다. 기기에 저장된 정보는 <strong>앱을 삭제하거나 휴대폰 설정에서 앱 데이터를 지우면</strong> 함께 삭제됩니다.</p>
     </div>
 
     <div class="card">
-      <h3>⑤ 꼭 확인해 주세요</h3>
+      <h3>⑥ 꼭 확인해 주세요</h3>
       <ul>
-        <li>계정을 삭제하면 클라우드 백업과 커뮤니티 글·댓글은 <strong>되돌릴 수 없습니다</strong>. 필요한 기록은 미리 보관해 주세요.</li>
+        <li>계정을 삭제하면 클라우드 백업과 커뮤니티 글·댓글은 <strong>되돌릴 수 없습니다</strong>. 같은 이메일로 다시 가입해도 예전 기록은 돌아오지 않으니 필요한 기록은 미리 보관해 주세요.</li>
         <li>광고 식별자 등 Google AdMob이 자체적으로 처리하는 정보는 Google의 보관 정책을 따릅니다. Google 광고 설정(<a href="https://myadcenter.google.com" rel="noopener">myadcenter.google.com</a>)에서 직접 관리할 수 있습니다.</li>
         <li>현행 법령상 계정 삭제 후 별도로 보관해야 하는 개인정보는 없습니다.</li>
       </ul>
@@ -324,6 +334,7 @@ footer.site-footer{border-top:1px solid var(--border);background:var(--surface);
       <li>이용자는 언제든지 본인의 개인정보에 대한 <strong>열람·정정·삭제·처리 정지</strong>를 요청하거나 동의를 철회할 수 있습니다.</li>
       <li>앱 안에서 직접 할 수 있는 일:
         <ul>
+          <li>마이페이지 → <strong>회원 탈퇴</strong>로 계정과 클라우드 백업·커뮤니티 글 삭제(즉시)</li>
           <li>마이페이지에서 아이 정보·학원 정보 수정 및 삭제, 알림 설정 변경, 가족 공유 나가기, 로그아웃</li>
           <li>커뮤니티에서 내가 쓴 글·댓글·태그 후기 삭제</li>
         </ul>
@@ -389,7 +400,7 @@ footer.site-footer{border-top:1px solid var(--border);background:var(--surface);
           <tr><th scope="row">운영</th><td>스쿨노트(SchoolNote) 운영자</td></tr>
           <tr><th scope="row">개인정보 보호책임자</th><td>스쿨노트 운영자</td></tr>
           <tr><th scope="row">문의 이메일</th><td><a href="mailto:219littlethings@gmail.com">219littlethings@gmail.com</a></td></tr>
-          <tr><th scope="row">계정 삭제 요청</th><td><a href="mailto:219littlethings@gmail.com?subject=%5B%EC%8A%A4%EC%BF%A8%EB%85%B8%ED%8A%B8%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD%5D">219littlethings@gmail.com</a> (제목: [스쿨노트 계정 삭제 요청])</td></tr>
+          <tr><th scope="row">계정 삭제 요청</th><td>앱 내 <strong>마이페이지 → 회원 탈퇴</strong>(즉시) · 이메일 <a href="mailto:219littlethings@gmail.com?subject=%5B%EC%8A%A4%EC%BF%A8%EB%85%B8%ED%8A%B8%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD%5D">219littlethings@gmail.com</a> (제목: [스쿨노트 계정 삭제 요청])</td></tr>
         </tbody>
       </table>
     </div>
